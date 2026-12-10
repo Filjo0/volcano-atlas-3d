@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; font: 100%/1.6 system-ui, sans-serif; }
+body { margin: 0; }
+header, main { margin: auto; max-width: 46rem; padding: 1.25rem clamp(1rem, 5vw, 2rem); }
+header { border-bottom: 1px solid GrayText; display: flex; flex-wrap: wrap; gap: .55rem 1.5rem; }
+nav { display: flex; flex-wrap: wrap; gap: .55rem 1rem; flex-basis: 100%; }
+[aria-current] { font-weight: 700; }
+h1, h2 { line-height: 1.22; }
+li + li { margin-top: .5rem; }
+a { overflow-wrap: anywhere; }
